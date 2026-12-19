@@ -1,7 +1,7 @@
 pluginManagement {
     repositories {
         google()
-        mavenCentral()
+        maven { url = uri("https://repo1.maven.org/maven2/") }
         gradlePluginPortal()
     }
 }
@@ -10,7 +10,7 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
-        mavenCentral()
+        maven { url = uri("https://repo1.maven.org/maven2/") }
         // [T-android-vad] RealTimeCutVADLibraryForAndroid ships via JitPack
         // only. Same author and same underlying stack (Silero + ONNX Runtime +
         // WebRTC APM) as the RealTimeCutVADLibrary SPM package iOS already
@@ -27,5 +27,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Minis"
+rootProject.name = "Suikou"
 include(":app")
